@@ -6,3 +6,5 @@
 3. Any time we use data.frame, use stringsAsFactors = FALSE
 4. Make sure any subset of a data.frame i.e. dat[, ] uses drop = FALSE
 5. Remove cheeky tests and comments in code
+6. Run goodpractice functions on package and must pass
+7. Use seq_len etc instead of 1:nrow etc. 
