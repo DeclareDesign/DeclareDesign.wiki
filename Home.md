@@ -11,4 +11,4 @@
 8. Use lintr to make code conform to tidyverse style
 9. Depend on R version >= current r-oldrel at time of release
 10. Even points are for CRAN, odd points are for dra
-11. Error messages - [http://style.tidyverse.org/error-messages.html]
+11. Error messages - <http://style.tidyverse.org/error-messages.html>
