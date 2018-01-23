@@ -8,7 +8,7 @@
 5. Remove cheeky tests and comments in code
 6. Run goodpractice functions on package and must pass
 7. Use seq_len etc instead of 1:nrow etc. 
-8. Use lintr to make code conform to tidyverse style
+8. Use styler to make code conform to tidyverse style
 9. Depend on R version >= current r-oldrel at time of release
 10. Even points are for CRAN, odd points are for dra
 11. Error messages - <http://style.tidyverse.org/error-messages.html>
