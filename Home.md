@@ -12,3 +12,16 @@
 9. Depend on R version >= current r-oldrel at time of release
 10. Even points are for CRAN, odd points are for dra
 11. Error messages - <http://style.tidyverse.org/error-messages.html>
+
+# Updating documentation
+
+To install our version of `pkgdown`:
+``` r
+devtools::install_github("aaronrudkin/pkgdown")
+```
+
+
+To run:
+``` r
+pkgdown::build_site()
+```
