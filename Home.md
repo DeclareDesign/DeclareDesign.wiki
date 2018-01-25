@@ -22,6 +22,6 @@ devtools::install_github("aaronrudkin/pkgdown")
 
 
 To run:
-``` r
-pkgdown::build_site()
+``` bash
+R --vanilla -e "pkgdown::build_site()"
 ```
