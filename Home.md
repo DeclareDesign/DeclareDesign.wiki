@@ -12,6 +12,8 @@
 9. Depend on R version >= current r-oldrel at time of release
 10. Even points are for CRAN, odd points are for dra
 11. Error messages - <http://style.tidyverse.org/error-messages.html>
+12. Has today's date when you submit in DESCRIPTION
+13. Includes cran-comments.md, and that text is pasted into "Comments" window on CRAN web form
 
 # Updating documentation
 
