@@ -10,10 +10,12 @@
 7. Use seq_len etc instead of 1:nrow etc. 
 8. Use styler to make code conform to tidyverse style
 9. Depend on R version >= current r-oldrel at time of release
-10. Even points are for CRAN, odd points are for dra
+10. Even points are for CRAN, odd points are for drat
 11. Error messages - <http://style.tidyverse.org/error-messages.html>
 12. Has today's date when you submit in DESCRIPTION
 13. Includes cran-comments.md, and that text is pasted into "Comments" window on CRAN web form
+    a. In general it is hard to add new fields to DESCRIPTION despite what is said in "Writing R Extensions" under Section 1.1.1 (https://cran.r-project.org/doc/manuals/R-exts.html#The-DESCRIPTION-file). In general we should avoid this.
+    b. If implementing a method that is relatively new/uncommon, cite it in the DESCRITION file using `Author (Year) <doi:XXX>`
 
 # Development releases
 
