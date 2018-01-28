@@ -9,7 +9,7 @@
 6. Run goodpractice functions on package and must pass
 7. Use seq_len etc instead of 1:nrow etc. 
 8. Use styler to make code conform to tidyverse style
-9. Spell check! 
+9. Spell check via https://github.com/ropensci/spelling
 10. Depend on R version >= current r-oldrel at time of release
 11. Even points are for CRAN, odd points are for drat
 12. Error messages - <http://style.tidyverse.org/error-messages.html>
