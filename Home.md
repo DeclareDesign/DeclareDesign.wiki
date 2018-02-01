@@ -17,6 +17,7 @@
 14. Includes cran-comments.md, and that text is pasted into "Comments" window on CRAN web form
     - In general it is hard to add new fields to DESCRIPTION despite what is said in "Writing R Extensions" under Section 1.1.1 (https://cran.r-project.org/doc/manuals/R-exts.html#The-DESCRIPTION-file). In general we should avoid this.
     - If implementing a method that is relatively new/uncommon, cite it in the DESCRITION file using `Author (Year) <doi:XXX>`
+15. Prefer `is.numeric` predicates over `!is.null` 
 
 # Development releases
 
