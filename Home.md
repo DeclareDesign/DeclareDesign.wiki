@@ -12,12 +12,18 @@
 9. Spell check via https://github.com/ropensci/spelling
 10. Depend on R version >= current r-oldrel at time of release
 11. Even points are for CRAN, odd points are for drat
+    - Import cran versions of other packages if possible, otherwise will have to wait on their release 
 12. Error messages - <http://style.tidyverse.org/error-messages.html>
 13. Has today's date when you submit in DESCRIPTION
 14. Includes cran-comments.md, and that text is pasted into "Comments" window on CRAN web form
     - In general it is hard to add new fields to DESCRIPTION despite what is said in "Writing R Extensions" under Section 1.1.1 (https://cran.r-project.org/doc/manuals/R-exts.html#The-DESCRIPTION-file). In general we should avoid this.
     - If implementing a method that is relatively new/uncommon, cite it in the DESCRITION file using `Author (Year) <doi:XXX>`
 15. Prefer `is.numeric` predicates over `!is.null` 
+
+# After acceptance
+
+1. Make a github release from master with version number tag
+2. Increment version to the next odd point - travis and appveyor should generate new 
 
 # Development releases
 
