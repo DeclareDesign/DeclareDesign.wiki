@@ -12,14 +12,11 @@ Default names and labels for all objects to allow these two behaviors:
   replace(design, population, population2)
 
 # Summary and accessing design
-summary(design, verbose = FALSE)
-to produce a tabular result with number, name, label, type, and formula of steps
-get_step(design, type = estimand)
-to get list of steps
-find_object(design, name)
-find address of an object in a design; eg  my_hidden_function
-get_object(design, name, address)
-get an object in a design; eg  my_hidden_function
+- summary(design, verbose = FALSE) to produce a tabular result with number, name, label, type, and formula of steps
+- get_step(design, type = estimand) to get list of steps
+- find_object(design, name) find address of an object in a design; eg  my_hidden_function
+- get_object(design, name, address)
+- get an object in a design; eg  my_hidden_function
 
 # Study Implementation
 - get_sample(design, data)
