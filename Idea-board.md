@@ -1,8 +1,9 @@
+# Docs
+- More detail in help files / spelling check throughout help files
+
 # Integrations
 
 - Qualtrics, SurveyCTO, ODK app to export active survey as a fabricatr call
-
-# More detail in help files / spelling check throughout help files
 
 # Names and Labels
 Default names and labels for all objects to allow these two behaviors:
