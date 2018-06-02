@@ -20,6 +20,9 @@
     - If implementing a method that is relatively new/uncommon, cite it in the DESCRITION file using `Author (Year) <doi:XXX>`
 15. Prefer `is.numeric` predicates over `!is.null` 
 16. If there is compiled code, run check with `--use-valgrind` to check for memory issues
+17. Every step should have Steps should all have an inherit tag - @inheritparams declare_internal_inherit_params
+
+
 
 # After acceptance
 
