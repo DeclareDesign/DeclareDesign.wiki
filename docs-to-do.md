@@ -1,0 +1,1 @@
+- make a "how to use a model with declare_estimator" link to https://broom.tidyverse.org/articles/available-methods.html
