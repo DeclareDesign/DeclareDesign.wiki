@@ -21,7 +21,7 @@
 15. Prefer `is.numeric` predicates over `!is.null` 
 16. If there is compiled code, run check with `--use-valgrind` to check for memory issues
 17. Every step should have Steps should all have an inherit tag - @inheritparams declare_internal_inherit_params
-
+18. Run all skipped tests (some are too long for CRAN)
 
 
 # After acceptance
