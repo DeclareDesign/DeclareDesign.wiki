@@ -34,16 +34,3 @@
 Development releases have an odd point (eg 0.3, 1.7 etc).  These are built continuously from the master branch by Travis and hosted via drat at https://r.declaredesign.org . 
 
 Because of this automation, don't merge anything to master that is broken or would be considered too rough for a power user to figure out. You may bump the patch version if you so desire. 
-
-# Updating documentation
-
-To install our version of `pkgdown`:
-``` r
-devtools::install_github("aaronrudkin/pkgdown")
-```
-
-
-To run:
-``` bash
-R --vanilla -e "pkgdown::build_site()"
-```
